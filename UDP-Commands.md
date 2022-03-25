@@ -34,7 +34,7 @@ List of Commands
 | -----  | ------- | ------- | ------- |
 | Data Acquisition | gettimeinfo | none | Gets a string of information of PC clock time and ADC counts |
 | Sound Recorder | start, stop, startbuffered, cycle | none | start / stop recording, start recording with buffer, start predefined recording cycle |
-| Sound Recorder | outputfolder | folder name | pass a new folder name for the storage of sound recordings |
+| Sound Recorder | outputfolder | folder name | Set a new folder name for the storage of sound recordings |
 
 
 
