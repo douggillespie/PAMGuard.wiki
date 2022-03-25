@@ -27,7 +27,12 @@ List of Commands
 | setxmlsettings | Set XML settings for a module. Note that the format has to be exactly right, so you'll only ever use this with xml previously retrieved using getxmlsettings, e.g. a workflow might be to retrieve settings, modify one or two parameters (e.g. a detection threshold) in the xml document, set the xml back. Note that updated settings will be saved in the psfx file next time PAMGuard exits. | Module type, Module name (or wild cards), xml string |
 
 
+### tellmodule implementations
 
+
+
+### xml settings 
+These are not documented, you should retrieve settings with getxmlsettings and work it out. You'll find that most have a reasonably obvious parameter name and that the numbers you see relate reasonably obviously to 
 
 
 
