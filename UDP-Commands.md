@@ -24,7 +24,7 @@ List of Commands
 | kill | try to stop and exit PAMGuard, not waiting for any checks on systems shutting down correctly. However, if you get to this point, where things aren't responding correctly, it's quite possible kill won't work either | | 
 | tellmodule | send a command or request specific information from a module | Module type, Module name (or wild cards) and other optional commands to the specified module |
 | getxmlsettings | Retrieve module configuration in xml format | Module type, Module name (or wild cards) |
-| setxmlsettings | Set XML settings for a module. Note that the format has to be exactly right, so you'll only ever use this with xml previously retrieved using getxmlsettings, e.g. a workflow might be to retrieve settings, modify one or two parameters (e.g. a detection threshold) in the xml document, set the xml back. | Module type, Module name (or wild cards), xml string |
+| setxmlsettings | Set XML settings for a module. Note that the format has to be exactly right, so you'll only ever use this with xml previously retrieved using getxmlsettings, e.g. a workflow might be to retrieve settings, modify one or two parameters (e.g. a detection threshold) in the xml document, set the xml back. Note that updated settings will be saved in the psfx file next time PAMGuard exits. | Module type, Module name (or wild cards), xml string |
 
 
 
