@@ -17,8 +17,7 @@ List of Commands
 | start | starts processing | |
 | stop | stops processing |
 | ping | returns 'ping' (to check the UDP port is working) |
-| status | Gets the status of PAMGuard as an integer where 0=Idle; 1=Running; 3=Stalled (something is wrong and no data are being acquired); 
-4=Initialising (still setting up - wait a couple of seconds and try again) |
+| status | Gets the status of PAMGuard as an integer where 0=Idle; 1=Running; 3=Stalled (something is wrong and no data are being acquired);  4=Initialising (still setting up - wait a couple of seconds and try again) |
 | summary | Gets summary information from all PAMGuard modules |
 
 
