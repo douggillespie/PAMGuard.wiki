@@ -28,11 +28,14 @@ List of Commands
 
 
 ### tellmodule implementations
+(Expanding as more functionality is added)
 
 
 
 ### xml settings 
-These are not documented, you should retrieve settings with getxmlsettings and work it out. You'll find that most have a reasonably obvious parameter name and that the numbers you see relate reasonably obviously to 
+These are not documented, you should retrieve settings with getxmlsettings and work it out. You'll find that most have a reasonably obvious parameter names and that the numbers you see relate reasonably obviously to parameters available through the PAMGuard GUI. 
+
+Also note that these xml configurations do not necessarily contain every parameter used by PAMGuard. Depending on the code for specific parameter objects within PAMGuard, it may be necessary to add a few lines of code to expose 'private' parameters or those held within more complex objects within objects (e.g. list of classifier settings). 
 
 
 
