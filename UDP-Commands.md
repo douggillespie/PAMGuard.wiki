@@ -22,6 +22,11 @@ List of Commands
 | summarypeek | As summary, but does not clear detection counts | |
 | exit | exits PAMGuard (issue a stop first) |  |
 | kill | try to stop and exit PAMGuard, not waiting for any checks on systems shutting down correctly. However, if you get to this point, where things aren't responding correctly, it's quite possible kill won't work either | | 
+| tellmodule |
+| getxmlsettings |
+| setxmlsettings |
+
+
 
 
 
