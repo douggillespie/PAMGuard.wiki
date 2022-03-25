@@ -1,6 +1,21 @@
-UDP and Terminal commands to PAMGuard
+# UDP and Terminal commands to PAMGuard
 
 Terminal commands and UDP commands are the same and can be entered at the terminal or can be sent via UDP if PAMGuard
 is launched with the -port #### [[command line option|Command-Line]].
 
+Commands are all in plain text format and will also all return a response in plain text. If the command is issued from the terminal
+the reply will display in the terminal. If sent via UDP, the sending software should read the network socket to retrieve the returned
+datatgram. 
+
+Some commands require no additional arguments, others require arguments and may also require a module type and a module name. In these instances wild card characters (*) can be used and the command will be sent to all modules satisfying those matches. In many instances, this will not make sense if a particular command is sent to an inappropriate module. 
+
 List of Commands
+
+| Command | Purpose | Options / additional parameters | 
+| ------- | ------- | ----------------------------    |
+| help |  Gets a list of available commands| |
+| start | starts processing | |
+| stop | stops processing |
+| ping | returns 'ping' (to check the UDP port is working) |
+
+
