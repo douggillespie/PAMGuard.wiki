@@ -11,9 +11,9 @@ Some of these are under development and may not be currently available or stable
 | -nogui | run without the graphical user interface |
 | -psf "*******" | launch with a specified psfx file "*******" (full path to psfx file, should be OK with spaces if enclosed in ""). The normal dialog where you select the psfx will not appear. |
 | -port **** | open a UDP port **** (integer number) to receive UDP commands and status requests.|
-| -wavfilefolder **** | Set the folder of wav files for sound acquisition module |
-| -binaryfolder **** | Set the folder for binary file storage (will be created) |
-| -databasefile **** | Set the database name for storage (SQLite only, created automatically |
+| -wavfilefolder "****" | Set the folder of wav files for sound acquisition module |
+| -binaryfolder "****" | Set the folder for binary file storage (will be created) |
+| -databasefile "****" | Set the database name for storage (SQLite only, created automatically |
 | -autostart | Processing will start automatically once modules are loaded |
 | -autoexit | PAMGuard will exit as soon as processing of multiple files is complete |
 
