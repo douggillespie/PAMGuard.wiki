@@ -20,7 +20,8 @@ List of Commands
 | status | Gets the status of PAMGuard as an integer where 0=Idle; 1=Running; 3=Stalled (something is wrong and no data are being acquired);  4=Initialising (still setting up - wait a couple of seconds and try again) |
 | summary | Gets summary information from all PAMGuard modules. This is only implemented for some modules and returns information such as summary counts of number of detections. Where detection counts are returned, the counts will be cleared prior to the next call |
 | summarypeek | As summary, but does not clear detection counts | |
-| exit | exits PAMGuard (issue a stop first) |  |
+| exit | exits PAMGuard (issue a stop first and saves the current configuration) |  |
+| exitnosave | exits PAMGuard (issue a stop, but don't save the configuration) |  |
 | kill | try to stop and exit PAMGuard, not waiting for any checks on systems shutting down correctly. However, if you get to this point, where things aren't responding correctly, it's quite possible kill won't work either | | 
 | tellmodule | send a command or request specific information from a module | Module type, Module name (or wild cards) and other optional commands to the specified module |
 | getxmlsettings | Retrieve module configuration in xml format | Module type, Module name (or wild cards) |
