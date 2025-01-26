@@ -18,5 +18,9 @@ Some of these are under development and may not be currently available or stable
 | -autostart | Processing will start automatically once modules are loaded |
 | -autoexit | PAMGuard will exit as soon as processing of multiple files is complete |
 | -reprocessoption | Tell PAMGuard what to do if there are existing data in the binary output or the database. Options are STARTNORMAL, CONTINUECURRENTFILE, CONTINUENEXTFILE, OVERWRITEALL, DONTSSTART |
+| -multicast | Multicast addree and port for commands from the Batch Processor |
+| -netSend.id1 | First id code for messaging between PAMGuard instances (e.g. to batch processor) |
+| -netSend.id2 | Second id code for messaging between PAMGuard instances (e.g. to batch processor) |
+
 
 Several commands are most sensibly used together, for instance if you launch PAMGuard without the GUI, you'll need to also set the -psf option and may also want to use the -port option to control PAMGuard via [[UDP commands|UDP-Commands]]. 
